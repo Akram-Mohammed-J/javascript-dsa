@@ -121,6 +121,20 @@ flowchart TD
 ### Strong architecture line
 > I would separate URL state, server state, and UI state clearly instead of putting everything into one global store.
 
+## Controlled vs uncontrolled state
+
+This usually means **who owns the state**.
+
+- **Controlled**: the parent owns the state and passes it down with callbacks.
+- **Uncontrolled**: the component manages its own internal state.
+
+Example:
+- A **controlled modal** gets `open` and `onClose` from the parent.
+- An **uncontrolled modal** tracks `open` internally.
+
+### Interview line
+> I prefer controlled components when the state must coordinate with routing, global state, or other components. I use uncontrolled components when the behavior is simple and fully local.
+
 ---
 
 # D — Data model
